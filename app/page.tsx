@@ -59,18 +59,18 @@ export default function Home() {
       </nav>
 
       {/* Hero — 검색창 중심 */}
-      <section className="flex-1 flex flex-col items-center justify-center px-6 py-20 bg-white">
+      <section className="flex-1 flex flex-col items-center justify-center px-6 py-8 bg-white">
         <div className="w-full max-w-2xl flex flex-col items-center text-center">
 
           {/* 로고 마크 */}
-          <div className="w-14 h-14 bg-blue-600 rounded-2xl flex items-center justify-center mb-6 shadow-sm">
-            <Shield className="w-7 h-7 text-white" />
+          <div className="w-12 h-12 bg-blue-600 rounded-2xl flex items-center justify-center mb-4 shadow-sm">
+            <Shield className="w-6 h-6 text-white" />
           </div>
 
-          <h1 className="text-3xl md:text-4xl font-bold text-gray-900 leading-tight mb-3">
+          <h1 className="text-3xl md:text-4xl font-bold text-gray-900 leading-tight mb-2">
             AI노무지킴이
           </h1>
-          <p className="text-gray-400 text-base mb-10">
+          <p className="text-gray-400 text-base mb-7">
             노무 이슈를 입력하면 리스크와 법적 부담 수준을 바로 확인합니다
           </p>
 
